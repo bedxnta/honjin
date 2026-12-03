@@ -17,6 +17,7 @@ Honjin (本陣) is a pure, client-side document toolkit built with tactile engin
 | **Organize** | **Organize Pages** | Live thumbnail drag-and-drop reordering, quick rotation, and page removal. |
 | | **Rotate PDF** | Visual orientation grid with individual and batch ($90^\circ, 180^\circ, 270^\circ$) rotation. |
 | | **Delete Pages** | Interactive visual grid to select and discard unwanted pages. |
+| | **Keep Pages** | Interactive visual grid to select pages for a new PDF. |
 | **Edit & Sign**| **Sign PDF** | Smooth canvas signature pad with ink options (Black, Blue, Red, Pencil), typed signatures, and placement stage. |
 | | **Crop & Trim Margins** | Interactive visual box drag-handles and preset margin trimming with live multi-page preview. |
 | | **Watermark PDF** | Diagonal/horizontal text watermark with live opacity, angle, and color preview. |
